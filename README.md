@@ -36,7 +36,7 @@ This repo holds **how the course is taught**. The [AI Education guide](https://a
 | 2 | [Securing Spaces](units/02-securing-spaces/) | ~24 | Drafted for review |
 | 3 | [Securing Networks](units/03-securing-networks/) | ~34 | Drafted for review |
 | 4 | [Securing Devices](units/04-securing-devices/) | ~30 | Drafted for review |
-| 5 | Securing Applications and Data | ~40 | Planned |
+| 5 | [Securing Applications and Data](units/05-securing-applications-and-data/) | ~40 | Drafted for review |
 | — | Exam review and AP Exam (May) | ~10 | — |
 | 6 | After the Exam (pathway extension) | ~15 | Planned |
 

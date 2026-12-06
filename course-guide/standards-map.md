@@ -42,16 +42,16 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 | 4.3 Protecting Devices | 4.3.A–4.3.D | [Lesson 4.3](../units/04-securing-devices/lesson-03-protecting-devices.md) |
 | 4.4 Detecting Attacks on Devices | 4.4.A–4.4.D | [Lesson 4.4](../units/04-securing-devices/lesson-04-detecting-attacks-on-devices.md); [Scenario 4](../units/04-securing-devices/projects/scenario-4-device-security-choice.md) |
 
-### Unit 5 · Securing Applications and Data *(planned)*
+### Unit 5 · Securing Applications and Data
 
 | Topic | LOs | Lesson |
 |---|---|---|
-| 5.1 Application and Data Vulnerabilities and Attacks | 5.1.A–5.1.C | Lesson 5.1 |
-| 5.2 Managerial Controls and Access Controls | 5.2.A–5.2.D | Lesson 5.2 |
-| 5.3 Protecting Stored Data with Cryptography | 5.3.A, 5.3.B | Lesson 5.3 |
-| 5.4 Asymmetric Cryptography | 5.4.A–5.4.C | Lesson 5.4 |
-| 5.5 Protecting Applications | 5.5.A, 5.5.B | Lesson 5.5; prompt-injection lab |
-| 5.6 Detecting Attacks on Data and Applications | 5.6.A–5.6.E | Lesson 5.6 |
+| 5.1 Application and Data Vulnerabilities and Attacks | 5.1.A–5.1.C | [Lesson 5.1](../units/05-securing-applications-and-data/lesson-01-application-and-data-vulnerabilities.md) |
+| 5.2 Managerial Controls and Access Controls | 5.2.A–5.2.D | [Lesson 5.2](../units/05-securing-applications-and-data/lesson-02-managerial-and-access-controls.md); [Scenario 5](../units/05-securing-applications-and-data/projects/scenario-5-data-security-choice.md) (../units/05-securing-applications-and-data/5A) |
+| 5.3 Protecting Stored Data with Cryptography | 5.3.A, 5.3.B | [Lesson 5.3](../units/05-securing-applications-and-data/lesson-03-symmetric-encryption.md) |
+| 5.4 Asymmetric Cryptography | 5.4.A–5.4.C | [Lesson 5.4](../units/05-securing-applications-and-data/lesson-04-asymmetric-cryptography.md); [Scenario 5](../units/05-securing-applications-and-data/projects/scenario-5-data-security-choice.md) (../units/05-securing-applications-and-data/5B) |
+| 5.5 Protecting Applications | 5.5.A, 5.5.B | [Lesson 5.5](../units/05-securing-applications-and-data/lesson-05-protecting-applications.md); [Lab 5](../units/05-securing-applications-and-data/labs/lab-05-prompt-injection.md) |
+| 5.6 Detecting Attacks on Data and Applications | 5.6.A–5.6.E | [Lesson 5.6](../units/05-securing-applications-and-data/lesson-06-detecting-attacks-on-data-and-applications.md) |
 
 ## AI targets → lessons
 
@@ -59,7 +59,7 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 |---|---|---|---|
 | [SEC-1](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-1--analyze-risk-with-and-without-ai-cb) Analyze risk with and without AI | Lesson 1.0 | Lesson 2.1; every unit project | [Scenario 2A project](../units/02-securing-spaces/projects/scenario-2a-securing-xtensr-labs.md) |
 | [SEC-2](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-2--recognize-ai-enabled-attacks-cb) Recognize AI-enabled attacks | Lesson 1.4 | Lesson 4.1 | [Lab 1](../units/01-introduction-to-security/labs/lab-01-spot-the-ai-enabled-attack.md) |
-| [SEC-3](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-3--attacks-on-ai-systems-and-controls-cb--ext) Attacks on AI systems, and controls | Lesson 1.4 | Lessons 5.1, 5.5 | Unit 5 prompt-injection lab |
+| [SEC-3](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-3--attacks-on-ai-systems-and-controls-cb--ext) Attacks on AI systems, and controls | Lesson 1.4 | Lessons 5.1, 5.5 | [Lab 5](../units/05-securing-applications-and-data/labs/lab-05-prompt-injection.md) |
 | [SEC-4](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-4--use-ai-in-cyber-defense-cb) Use AI in cyber defense | Lesson 1.5 | Lessons 4.3, 5.6 | [Lab 3A](../units/03-securing-networks/labs/lab-03a-ai-reviews-our-firewall.md) |
 | [SEC-5](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-5--ai-threat-detection-and-alert-thresholds-cb) AI threat detection and alert thresholds | Lesson 1.5 | Lessons 3.5, 4.4 | [Lab 3B](../units/03-securing-networks/labs/lab-03b-set-the-threshold.md) |
 | [SEC-6](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-6--law-policy-and-recommending-ai-for-security-ext) Law, policy and recommending AI for security | Lesson 1.0 | Lessons 2.3, 5.2 | Unit 6 recommendation |
