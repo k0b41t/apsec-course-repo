@@ -33,7 +33,7 @@ This repo holds **how the course is taught**. The [AI Education guide](https://a
 | Unit | Title (College Board) | Days | Status |
 |---|---|---|---|
 | 1 | [Introduction to Security](units/01-introduction-to-security/) | ~16 | Drafted for review |
-| 2 | Securing Spaces | ~24 | Planned |
+| 2 | [Securing Spaces](units/02-securing-spaces/) | ~24 | Drafted for review |
 | 3 | Securing Networks | ~34 | Planned |
 | 4 | Securing Devices | ~30 | Planned |
 | 5 | Securing Applications and Data | ~40 | Planned |

@@ -5,7 +5,7 @@ Built around a 175-day year with 50-minute periods. The CED suggests about 110 c
 | When | Block | CED periods | Days |
 |---|---|---|---|
 | Aug–Sep | [Unit 1 · Introduction to Security](../units/01-introduction-to-security/) (plus lab safety and virtual lab orientation) | ~10 | ~16 |
-| Sep–Oct | Unit 2 · Securing Spaces | ~21 | ~24 |
+| Sep–Oct | [Unit 2 · Securing Spaces](../units/02-securing-spaces/) | ~21 | ~24 |
 | Nov–Jan | Unit 3 · Securing Networks | ~26 | ~34 |
 | Jan–Mar | Unit 4 · Securing Devices | ~23 | ~30 |
 | Mar–Apr | Unit 5 · Securing Applications and Data | ~30 | ~40 |
