@@ -23,15 +23,15 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 | 2.3 Protecting Physical Spaces | 2.3.A, 2.3.B | [Lesson 2.3](../units/02-securing-spaces/lesson-03-protecting-physical-spaces.md) |
 | 2.4 Detecting Physical Attacks | 2.4.A–2.4.C | [Lesson 2.4](../units/02-securing-spaces/lesson-04-detecting-physical-attacks.md); [Scenario 2A project](../units/02-securing-spaces/projects/scenario-2a-securing-xtensr-labs.md) |
 
-### Unit 3 · Securing Networks *(planned)*
+### Unit 3 · Securing Networks
 
 | Topic | LOs | Lesson |
 |---|---|---|
-| 3.1 Network Vulnerabilities and Attacks | 3.1.A–3.1.C | Lesson 3.1 |
-| 3.2 Protecting Networks: Managerial Controls and Wireless Security | 3.2.A, 3.2.B | Lesson 3.2 |
-| 3.3 Protecting Networks: Segmentation | 3.3.A, 3.3.B | Lesson 3.3 |
-| 3.4 Protecting Networks: Firewalls | 3.4.A–3.4.D | Lesson 3.4; firewall-review lab |
-| 3.5 Detecting Network Attacks | 3.5.A–3.5.E | Lesson 3.5; threshold lab |
+| 3.1 Network Vulnerabilities and Attacks | 3.1.A–3.1.C | [Lesson 3.1](../units/03-securing-networks/lesson-01-network-vulnerabilities.md) |
+| 3.2 Protecting Networks: Managerial Controls and Wireless Security | 3.2.A, 3.2.B | [Lesson 3.2](../units/03-securing-networks/lesson-02-managerial-controls-and-wireless.md) |
+| 3.3 Protecting Networks: Segmentation | 3.3.A, 3.3.B | [Lesson 3.3](../units/03-securing-networks/lesson-03-segmentation.md) |
+| 3.4 Protecting Networks: Firewalls | 3.4.A–3.4.D | [Lesson 3.4](../units/03-securing-networks/lesson-04-firewalls.md); [Lab 3A](../units/03-securing-networks/labs/lab-03a-ai-reviews-our-firewall.md) |
+| 3.5 Detecting Network Attacks | 3.5.A–3.5.E | [Lesson 3.5](../units/03-securing-networks/lesson-05-detecting-network-attacks.md); [Lab 3B](../units/03-securing-networks/labs/lab-03b-set-the-threshold.md) |
 
 ### Unit 4 · Securing Devices *(planned)*
 
@@ -60,7 +60,7 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 | [SEC-1](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-1--analyze-risk-with-and-without-ai-cb) Analyze risk with and without AI | Lesson 1.0 | Lesson 2.1; every unit project | [Scenario 2A project](../units/02-securing-spaces/projects/scenario-2a-securing-xtensr-labs.md) |
 | [SEC-2](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-2--recognize-ai-enabled-attacks-cb) Recognize AI-enabled attacks | Lesson 1.4 | Lesson 4.1 | [Lab 1](../units/01-introduction-to-security/labs/lab-01-spot-the-ai-enabled-attack.md) |
 | [SEC-3](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-3--attacks-on-ai-systems-and-controls-cb--ext) Attacks on AI systems, and controls | Lesson 1.4 | Lessons 5.1, 5.5 | Unit 5 prompt-injection lab |
-| [SEC-4](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-4--use-ai-in-cyber-defense-cb) Use AI in cyber defense | Lesson 1.5 | Lessons 4.3, 5.6 | Unit 3 firewall-review lab |
-| [SEC-5](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-5--ai-threat-detection-and-alert-thresholds-cb) AI threat detection and alert thresholds | Lesson 1.5 | Lesson 3.5 | Unit 3 threshold lab |
+| [SEC-4](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-4--use-ai-in-cyber-defense-cb) Use AI in cyber defense | Lesson 1.5 | Lessons 4.3, 5.6 | [Lab 3A](../units/03-securing-networks/labs/lab-03a-ai-reviews-our-firewall.md) |
+| [SEC-5](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-5--ai-threat-detection-and-alert-thresholds-cb) AI threat detection and alert thresholds | Lesson 1.5 | Lesson 3.5 | [Lab 3B](../units/03-securing-networks/labs/lab-03b-set-the-threshold.md) |
 | [SEC-6](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-6--law-policy-and-recommending-ai-for-security-ext) Law, policy and recommending AI for security | Lesson 1.0 | Lessons 2.3, 5.2 | Unit 6 recommendation |
 | [SEC-7](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-7--ai-and-cybersecurity-careers-ext) AI and cybersecurity careers | Lesson 1.5 | Throughout | Unit 6 career plan |
