@@ -10,7 +10,7 @@ Built around a 175-day year with 50-minute periods. The CED suggests about 110 c
 | Jan–Mar | [Unit 4 · Securing Devices](../units/04-securing-devices/) | ~23 | ~30 |
 | Mar–Apr | [Unit 5 · Securing Applications and Data](../units/05-securing-applications-and-data/) | ~30 | ~40 |
 | May | Exam review and AP Exam | — | ~10 |
-| After the exam | Unit 6 · After the Exam (SEC-6, SEC-7, capstone) | — | ~15 |
+| After the exam | [Unit 6 · After the Exam](../units/06-after-the-exam/) (SEC-6, SEC-7, capstone) | — | ~15 |
 | — | Buffer | — | ~6 |
 
 Use AP Classroom checks at the end of each unit, and keep one buffer day per unit for lab resets and reteaching.

@@ -38,7 +38,7 @@ This repo holds **how the course is taught**. The [AI Education guide](https://a
 | 4 | [Securing Devices](units/04-securing-devices/) | ~30 | Drafted for review |
 | 5 | [Securing Applications and Data](units/05-securing-applications-and-data/) | ~40 | Drafted for review |
 | — | Exam review and AP Exam (May) | ~10 | — |
-| 6 | After the Exam (pathway extension) | ~15 | Planned |
+| 6 | [After the Exam (pathway extension)](units/06-after-the-exam/) | ~15 | Drafted for review |
 
 Calendar: [pacing](course-guide/pacing.md). Where every College Board topic and AI target is taught: [standards map](course-guide/standards-map.md).
 

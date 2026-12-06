@@ -1,6 +1,6 @@
 # Standards Map
 
-Where each College Board topic, learning objective (LO) and AI target is taught. Codes come from the AP Cybersecurity CED (effective fall 2026). Units not yet written are marked *planned*.
+Where each College Board topic, learning objective (LO) and AI target is taught. Codes come from the AP Cybersecurity CED (effective fall 2026).
 
 ## College Board topics → lessons
 
@@ -62,5 +62,5 @@ Where each College Board topic, learning objective (LO) and AI target is taught.
 | [SEC-3](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-3--attacks-on-ai-systems-and-controls-cb--ext) Attacks on AI systems, and controls | Lesson 1.4 | Lessons 5.1, 5.5 | [Lab 5](../units/05-securing-applications-and-data/labs/lab-05-prompt-injection.md) |
 | [SEC-4](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-4--use-ai-in-cyber-defense-cb) Use AI in cyber defense | Lesson 1.5 | Lessons 4.3, 5.6 | [Lab 3A](../units/03-securing-networks/labs/lab-03a-ai-reviews-our-firewall.md) |
 | [SEC-5](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-5--ai-threat-detection-and-alert-thresholds-cb) AI threat detection and alert thresholds | Lesson 1.5 | Lessons 3.5, 4.4 | [Lab 3B](../units/03-securing-networks/labs/lab-03b-set-the-threshold.md) |
-| [SEC-6](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-6--law-policy-and-recommending-ai-for-security-ext) Law, policy and recommending AI for security | Lesson 1.0 | Lessons 2.3, 5.2 | Unit 6 recommendation |
-| [SEC-7](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-7--ai-and-cybersecurity-careers-ext) AI and cybersecurity careers | Lesson 1.5 | Throughout | Unit 6 career plan |
+| [SEC-6](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-6--law-policy-and-recommending-ai-for-security-ext) Law, policy and recommending AI for security | Lesson 1.0 | Lessons 2.3, 5.2 | [Lesson 6.2](../units/06-after-the-exam/lesson-02-ai-security-recommendation.md) |
+| [SEC-7](https://ai-ed.omegabluecs.com/cte-ap-cybersecurity/#sec-7--ai-and-cybersecurity-careers-ext) AI and cybersecurity careers | Lesson 1.5 | Throughout | [Lesson 6.3](../units/06-after-the-exam/lesson-03-ai-and-cybersecurity-careers.md) |
