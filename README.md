@@ -32,13 +32,13 @@ This repo holds **how the course is taught**. The [AI Education guide](https://a
 
 | Unit | Title (College Board) | Days | Status |
 |---|---|---|---|
-| 1 | [Introduction to Security](units/01-introduction-to-security/) | ~16 | Drafted for review |
-| 2 | [Securing Spaces](units/02-securing-spaces/) | ~24 | Drafted for review |
-| 3 | [Securing Networks](units/03-securing-networks/) | ~34 | Drafted for review |
-| 4 | [Securing Devices](units/04-securing-devices/) | ~30 | Drafted for review |
-| 5 | [Securing Applications and Data](units/05-securing-applications-and-data/) | ~40 | Drafted for review |
+| 1 | [Introduction to Security](units/01-introduction-to-security/) | ~16 | Approved |
+| 2 | [Securing Spaces](units/02-securing-spaces/) | ~24 | Approved |
+| 3 | [Securing Networks](units/03-securing-networks/) | ~34 | Approved |
+| 4 | [Securing Devices](units/04-securing-devices/) | ~30 | Approved |
+| 5 | [Securing Applications and Data](units/05-securing-applications-and-data/) | ~40 | Approved |
 | — | Exam review and AP Exam (May) | ~10 | — |
-| 6 | [After the Exam (pathway extension)](units/06-after-the-exam/) | ~15 | Drafted for review |
+| 6 | [After the Exam (pathway extension)](units/06-after-the-exam/) | ~15 | Approved |
 
 Calendar: [pacing](course-guide/pacing.md). Where every College Board topic and AI target is taught: [standards map](course-guide/standards-map.md).
 
