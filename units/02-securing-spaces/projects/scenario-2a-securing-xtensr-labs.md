@@ -9,6 +9,8 @@
 | **AI type** | Chat assistant for the AI-assisted analysis; AI as a team collaboration tool (4.C) |
 | **No-AI alternative** | Use the printed AI analysis of the same building for the comparison section |
 
+**Student version:** [Scenario 2A student scenario (PDF)](https://github.com/k0b41t/apsec-course-repo/blob/main/units/02-securing-spaces/projects/s2a-snapgram-labs-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s2a-snapgram-labs-student.md). Give it to each team. It frames the task as a request from the head of security at Snapgram, the course's [lab company](../../../course-guide/lab-company.md), and states the mission, the constraints, the checkpoints and the scoring, and leaves the analysis to the team. The rest of this page is the teacher version. You still provide the building plans and the list of current controls; relabel the College Board's Xtensr materials as Snapgram, or tell students they describe Snapgram. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Based on the College Board's **Scenario 2A · Securing Xtensr Labs**. You're on the physical security team at Xtensr Research Labs. Xtensr is buying a smaller research company in the same town, and you must assess the new lab's physical security. Using the building plans and the list of current controls the teacher provides:
