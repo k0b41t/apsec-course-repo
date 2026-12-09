@@ -9,6 +9,8 @@
 | **AI type** | Chat assistant (made-up details only) or the local model, for the comparison section |
 | **No-AI alternative** | Complete it without AI; use the printed AI analysis for the comparison section |
 
+**Student version:** [Scenario 5 student scenario (PDF)](https://github.com/k0b41t/apsec-course-repo/blob/main/units/05-securing-applications-and-data/projects/s5-data-security-choice-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s5-data-security-choice-student.md). Give it to each team. It sets the two College Board cases at made-up organizations, and states the mission, the constraints, the checkpoints and the scoring, and leaves the work plan to students. The rest of this page is the teacher version. You still provide each case's details and the lab VMs. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Choose one College Board scenario:

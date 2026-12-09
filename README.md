@@ -54,7 +54,7 @@ course-guide/
   ai-in-this-course.md     AI types, access and safeguards
   attack-lab-safety.md     authorization, isolation, consent; lab agreement
   lab-platform.md          the isolated cyber lab
-  lab-company.md           Snapgram, the made-up company in every scenario
+  lab-company.md           Snapgram and WorstBuy, the made-up lab companies
   templates/               unit, lesson, lab and project templates
 handouts/                  course-wide: risk report, AI-use log, finding-verification log
 units/NN-name/

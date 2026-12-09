@@ -9,6 +9,8 @@
 | **AI type** | Chat assistant (made-up details only) or the local model |
 | **No-AI alternative** | Complete it without AI. Use the printed AI analysis for the comparison section. |
 
+**Student version:** [Scenario 4 student scenario (PDF)](https://github.com/k0b41t/apsec-course-repo/blob/main/units/04-securing-devices/projects/s4-device-security-choice-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s4-device-security-choice-student.md). Give it to each team. It sets the three College Board cases as requests in a security team's queue, with made-up organizations (case B uses Snapgram, the course's [lab company](../../../course-guide/lab-company.md)), and states the mission, the constraints, the checkpoints and the scoring, and leaves the work plan to students. The rest of this page is the teacher version. You still provide each case's details and files: the farm-equipment brief, Snapgram's password policy and the lab VM, and the made-up logs. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Choose one College Board scenario:

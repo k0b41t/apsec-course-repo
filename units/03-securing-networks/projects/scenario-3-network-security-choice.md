@@ -9,6 +9,8 @@
 | **AI type** | Chat assistant (risk analysis with and without AI); local model for anything based on lab configurations |
 | **No-AI alternative** | Printed AI analysis of the same scenario |
 
+**Student version:** [Scenario 3 student scenario (PDF)](https://github.com/k0b41t/apsec-course-repo/blob/main/units/03-securing-networks/projects/s3-network-security-choice-student.pdf), with fillable reflection boxes; the same scenario as a [web page](s3-network-security-choice-student.md). Give it to each team. It sets the three College Board cases as clients of a security consulting team, with made-up names, and states the mission, the constraints, the checkpoints and the scoring, and leaves the design to the team. The rest of this page is the teacher version. You still provide the full details for each case. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Choose one College Board scenario:
